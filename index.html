@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+<body>
+<h1>Ejercicios de Casa</h1>
+<button onclick="validacionContraseña()">Valida Contraseña</button>
+<button onclick="validacionSueldo()">Valida Sueldo y Antiguedad</button>
+<script>
+function validacionContraseña() {
+let clave1 = prompt ("Dime la contraseña");
+let clave2 = prompt ("Dime otra vez la contraseña");
+if(clave1!==clave2){
+alert("La contraseña no es la misma")
+return false
+}
+if(clave1==clave2){
+alert("Contraseña Correcta");
+return true;
+}
+
+}
+function validacionSueldo(){
+let sueldo = prompt("Ingrese el sueldo del operario:");
+let antiguedad =prompt("Ingrese los años de antigüedad del operario:");
+let sueldoFinal = sueldo;
+if (sueldo < 500) {
+if (antiguedad >= 10) {
+sueldoFinal = sueldo * 1.20;
+
+alert("Se aplica un aumento del 20% por antigüedad. Sueldo a pagar: $" +sueldoFinal);
+} else {
+sueldoFinal = sueldo * 1.05;
+alert("Se aplica un aumento del 5%. Sueldo a pagar: $" + sueldoFinal);
+}
+} else {
+alert("Sueldo igual o superior a $500. Sueldo a pagar: $" + sueldoFinal);
+}
+}
+</script>
+</body>
+</html>
